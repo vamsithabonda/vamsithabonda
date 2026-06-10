@@ -52,14 +52,14 @@ A smart inventory and discount management system using SharePoint, Excel, and Po
 
 ## 📫 Connect With Me
 
-💼 LinkedIn
+💼 [LinkedIn](https://www.linkedin.com/in/devi-vamsitha-b-00222b291/)
 
-🏆 LeetCode
+🏆 [LeetCode](https://leetcode.com/u/BONDADEVIVAMSITHA/)
 
-💡 GeeksforGeeks
+💡 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/bondava9xo9/)
 
-🖥️ HackerRank
+🖥️ [HackerRank](https://www.hackerrank.com/profile/bondavamsitha)
 
-🍴 CodeChef
+🍴 [CodeChef](https://www.codechef.com/users/bondavamsitha)
 
 ⭐ Always eager to learn, build, and grow!
